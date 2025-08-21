@@ -1,0 +1,17 @@
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\bin\Debug\net6.0-windows7.0\CFileGenerator.exe
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\bin\Debug\net6.0-windows7.0\CFileGenerator.deps.json
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\bin\Debug\net6.0-windows7.0\CFileGenerator.runtimeconfig.json
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\bin\Debug\net6.0-windows7.0\CFileGenerator.dll
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\bin\Debug\net6.0-windows7.0\CFileGenerator.pdb
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net6.0-windows7.0\CFileGenerator.Form1.resources
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net6.0-windows7.0\CFileGenerator.Properties.Resources.resources
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net6.0-windows7.0\CFileGenerator.csproj.GenerateResource.cache
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net6.0-windows7.0\CFileGenerator.GeneratedMSBuildEditorConfig.editorconfig
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net6.0-windows7.0\CFileGenerator.AssemblyInfoInputs.cache
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net6.0-windows7.0\CFileGenerator.AssemblyInfo.cs
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net6.0-windows7.0\CFileGenerator.csproj.CoreCompileInputs.cache
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net6.0-windows7.0\CFileGenerator.dll
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net6.0-windows7.0\refint\CFileGenerator.dll
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net6.0-windows7.0\CFileGenerator.pdb
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net6.0-windows7.0\CFileGenerator.genruntimeconfig.cache
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net6.0-windows7.0\ref\CFileGenerator.dll

@@ -1,0 +1,7 @@
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net5.0-windows7.0\CFileGenerator.Form1.resources
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net5.0-windows7.0\CFileGenerator.Properties.Resources.resources
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net5.0-windows7.0\CFileGenerator.csproj.GenerateResource.cache
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net5.0-windows7.0\CFileGenerator.GeneratedMSBuildEditorConfig.editorconfig
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net5.0-windows7.0\CFileGenerator.AssemblyInfoInputs.cache
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net5.0-windows7.0\CFileGenerator.AssemblyInfo.cs
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Debug\net5.0-windows7.0\CFileGenerator.csproj.CoreCompileInputs.cache

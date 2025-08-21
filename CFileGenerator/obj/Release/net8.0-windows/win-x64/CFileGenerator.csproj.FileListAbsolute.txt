@@ -1,0 +1,17 @@
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\bin\Release\net8.0-windows\win-x64\CFileGenerator.exe
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\bin\Release\net8.0-windows\win-x64\CFileGenerator.deps.json
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\bin\Release\net8.0-windows\win-x64\CFileGenerator.runtimeconfig.json
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\bin\Release\net8.0-windows\win-x64\CFileGenerator.dll
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\bin\Release\net8.0-windows\win-x64\CFileGenerator.pdb
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Release\net8.0-windows\win-x64\CFileGenerator.Form1.resources
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Release\net8.0-windows\win-x64\CFileGenerator.csproj.GenerateResource.cache
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Release\net8.0-windows\win-x64\CFileGenerator.GeneratedMSBuildEditorConfig.editorconfig
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Release\net8.0-windows\win-x64\CFileGenerator.AssemblyInfoInputs.cache
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Release\net8.0-windows\win-x64\CFileGenerator.AssemblyInfo.cs
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Release\net8.0-windows\win-x64\CFileGenerator.csproj.CoreCompileInputs.cache
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Release\net8.0-windows\win-x64\CFileGenerator.dll
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Release\net8.0-windows\win-x64\refint\CFileGenerator.dll
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Release\net8.0-windows\win-x64\CFileGenerator.pdb
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Release\net8.0-windows\win-x64\CFileGenerator.genruntimeconfig.cache
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Release\net8.0-windows\win-x64\ref\CFileGenerator.dll
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\obj\Release\net8.0-windows\win-x64\CFileGenerator.Properties.Resources.resources

@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\WORK\\03 \u5DE5\u4F5C\u5F00\u5C55\\VSProj\\CfileGenerate\\CFileGenerator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C7244D5-D0AB-4E60-A0AE-D57DA8115A07}|CFileGenerator\\CFileGenerator.csproj|e:\\work\\03 \u5DE5\u4F5C\u5F00\u5C55\\vsproj\\cfilegenerate\\cfilegenerator\\cfilegenerator\\cfilegenerator.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{8C7244D5-D0AB-4E60-A0AE-D57DA8115A07}|CFileGenerator\\CFileGenerator.csproj|solutionrelative:cfilegenerator\\cfilegenerator.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C7244D5-D0AB-4E60-A0AE-D57DA8115A07}|CFileGenerator\\CFileGenerator.csproj|E:\\WORK\\03 \u5DE5\u4F5C\u5F00\u5C55\\VSProj\\CfileGenerate\\CFileGenerator\\cfilegenerator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8C7244D5-D0AB-4E60-A0AE-D57DA8115A07}|CFileGenerator\\CFileGenerator.csproj|solutionrelative:cfilegenerator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C7244D5-D0AB-4E60-A0AE-D57DA8115A07}|CFileGenerator\\CFileGenerator.csproj|e:\\work\\03 \u5DE5\u4F5C\u5F00\u5C55\\vsproj\\cfilegenerate\\cfilegenerator\\cfilegenerator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C7244D5-D0AB-4E60-A0AE-D57DA8115A07}|CFileGenerator\\CFileGenerator.csproj|solutionrelative:cfilegenerator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C7244D5-D0AB-4E60-A0AE-D57DA8115A07}|CFileGenerator\\CFileGenerator.csproj|e:\\work\\03 \u5DE5\u4F5C\u5F00\u5C55\\vsproj\\cfilegenerate\\cfilegenerator\\cfilegenerator\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C7244D5-D0AB-4E60-A0AE-D57DA8115A07}|CFileGenerator\\CFileGenerator.csproj|solutionrelative:cfilegenerator\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C7244D5-D0AB-4E60-A0AE-D57DA8115A07}|CFileGenerator\\CFileGenerator.csproj|e:\\work\\03 \u5DE5\u4F5C\u5F00\u5C55\\vsproj\\cfilegenerate\\cfilegenerator\\cfilegenerator\\cfilegenerator.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8C7244D5-D0AB-4E60-A0AE-D57DA8115A07}|CFileGenerator\\CFileGenerator.csproj|solutionrelative:cfilegenerator\\cfilegenerator.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CFileGenerator.csproj",
+              "DocumentMoniker": "E:\\WORK\\03 \u5DE5\u4F5C\u5F00\u5C55\\VSProj\\CfileGenerate\\CFileGenerator\\CFileGenerator\\CFileGenerator.csproj",
+              "RelativeDocumentMoniker": "CFileGenerator\\CFileGenerator.csproj",
+              "ToolTip": "E:\\WORK\\03 \u5DE5\u4F5C\u5F00\u5C55\\VSProj\\CfileGenerate\\CFileGenerator\\CFileGenerator\\CFileGenerator.csproj",
+              "RelativeToolTip": "CFileGenerator\\CFileGenerator.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-14T09:09:57.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CFileGenerator",
+              "DocumentMoniker": "E:\\WORK\\03 \u5DE5\u4F5C\u5F00\u5C55\\VSProj\\CfileGenerate\\CFileGenerator\\CFileGenerator\\CFileGenerator.csproj",
+              "RelativeDocumentMoniker": "CFileGenerator\\CFileGenerator.csproj",
+              "ToolTip": "E:\\WORK\\03 \u5DE5\u4F5C\u5F00\u5C55\\VSProj\\CfileGenerate\\CFileGenerator\\CFileGenerator\\CFileGenerator.csproj",
+              "RelativeToolTip": "CFileGenerator\\CFileGenerator.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-14T08:50:00.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\WORK\\03 \u5DE5\u4F5C\u5F00\u5C55\\VSProj\\CfileGenerate\\CFileGenerator\\CFileGenerator\\Form1.cs",
+              "RelativeDocumentMoniker": "CFileGenerator\\Form1.cs",
+              "ToolTip": "E:\\WORK\\03 \u5DE5\u4F5C\u5F00\u5C55\\VSProj\\CfileGenerate\\CFileGenerator\\CFileGenerator\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "CFileGenerator\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:09:28.744Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "E:\\WORK\\03 \u5DE5\u4F5C\u5F00\u5C55\\VSProj\\CfileGenerate\\CFileGenerator\\CFileGenerator\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "CFileGenerator\\Form1.Designer.cs",
+              "ToolTip": "E:\\WORK\\03 \u5DE5\u4F5C\u5F00\u5C55\\VSProj\\CfileGenerate\\CFileGenerator\\CFileGenerator\\Form1.Designer.cs",
+              "RelativeToolTip": "CFileGenerator\\Form1.Designer.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAxwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:08:08.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\WORK\\03 \u5DE5\u4F5C\u5F00\u5C55\\VSProj\\CfileGenerate\\CFileGenerator\\CFileGenerator\\Form1.cs",
+              "RelativeDocumentMoniker": "CFileGenerator\\Form1.cs",
+              "ToolTip": "E:\\WORK\\03 \u5DE5\u4F5C\u5F00\u5C55\\VSProj\\CfileGenerate\\CFileGenerator\\CFileGenerator\\Form1.cs",
+              "RelativeToolTip": "CFileGenerator\\Form1.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAASwLoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:02:15.81Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

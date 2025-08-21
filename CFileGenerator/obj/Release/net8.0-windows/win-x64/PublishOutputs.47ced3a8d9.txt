@@ -1,0 +1,2 @@
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\bin\Release\net8.0-windows\publish\win-x64\CFileGenerator.pdb
+E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\bin\Release\net8.0-windows\publish\win-x64\CFileGenerator.exe

@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>CFileGenerator</id>
+    <version>1.0.0</version>
+    <authors>CFileGenerator</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0-windows7.0" />
+    </dependencies>
+    <frameworkReferences>
+      <group targetFramework="net8.0-windows7.0">
+        <frameworkReference name="Microsoft.WindowsDesktop.App.WindowsForms" />
+      </group>
+    </frameworkReferences>
+    <contentFiles>
+      <files include="any/net8.0-windows7.0/test.ico" buildAction="Content" />
+    </contentFiles>
+  </metadata>
+  <files>
+    <file src="E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\bin\Debug\net8.0-windows\CFileGenerator.runtimeconfig.json" target="lib\net8.0-windows7.0\CFileGenerator.runtimeconfig.json" />
+    <file src="E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\bin\Debug\net8.0-windows\CFileGenerator.dll" target="lib\net8.0-windows7.0\CFileGenerator.dll" />
+    <file src="E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\test.ico" target="content\test.ico" />
+    <file src="E:\WORK\03 工作开展\VSProj\CfileGenerate\CFileGenerator\CFileGenerator\test.ico" target="contentFiles\any\net8.0-windows7.0\test.ico" />
+  </files>
+</package>
